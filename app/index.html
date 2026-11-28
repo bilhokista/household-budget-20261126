@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c29">
+  <title>Common Cents — Household budget</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="shell">
+    <aside>
+      <a class="brand" href="#overview"><span aria-hidden="true">◒</span><div>Common Cents<small>THE HOUSEHOLD LEDGER</small></div></a>
+      <nav aria-label="Budget sections">
+        <a href="#overview"><span aria-hidden="true">⌂</span> Overview</a>
+        <a href="#plan"><span aria-hidden="true">▤</span> Monthly plan</a>
+        <a href="#activity"><span aria-hidden="true">⇄</span> Transactions</a>
+        <a href="#ahead"><span aria-hidden="true">◷</span> Bills &amp; goals</a>
+      </nav>
+      <div class="side-note"><span>PRIVATE BY DESIGN</span><p>Your budget stays in this browser. Export a backup from Transactions.</p></div>
+    </aside>
+    <main id="content" tabindex="-1">
+      <header class="toolbar">
+        <span class="edition"><i></i> HOUSEHOLD FINANCE <b> / </b> <span id="data-label"></span></span>
+        <label class="month">Budget month <input id="month" type="month" required></label>
+      </header>
+      <div id="view"></div>
+      <footer><strong>Common Cents</strong><span>Amounts in USD · Saved on this device</span></footer>
+    </main>
+  </div>
+  <div class="toast" role="status" id="status"></div>
+  <dialog id="editor"></dialog>
+</body>
+</html>
